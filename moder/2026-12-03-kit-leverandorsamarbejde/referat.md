@@ -1,8 +1,10 @@
-# Deltagere
+# Referat af leverandørmøde med KvalitetsIT 
+
+Dato: 03-12-2026 kl. 10:30-12
+
+## Deltagere
 
 **Tilstede:** Henrik, Sune, Anne, Thomas, Thomas, Agnete og Bartosz.
-
-# Beslutninger
 
 ## Samarbejdsmodel
 
