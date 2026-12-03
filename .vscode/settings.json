@@ -1,0 +1,5 @@
+{
+  "markdown.marp.themes": [
+    "./dokumenter/os2-presentation/os2.css"
+  ]
+}
