@@ -39,8 +39,7 @@ Evt. Observers/ Gæster:
 - 2.2 **Status på leverandørmøde med KvalitetsIT** om samarbejdsmodel og månedlig release cyklus. 
 
 - 2.3 **Planlagt til release af admin-site i december:**
-
-https://github.com/OS2borgerPC/os2borgerpc-admin-site/milestone/2
+  https://github.com/OS2borgerPC/os2borgerpc-admin-site/milestone/2
 
 
 - 2.3 **Ny mødestruktur for koordinationsgruppen fra marts 2027**. Forslag: Hvert andet koordinationsgruppemøde aflyses og erstattes af ny aktivitet for medlemmer af produktfællesskabet: "Åbent Script-værksted". Læs beslutningsforslag her: 
