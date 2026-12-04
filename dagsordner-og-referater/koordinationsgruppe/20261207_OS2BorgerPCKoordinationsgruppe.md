@@ -38,9 +38,7 @@ Evt. Observers/ Gæster:
 
 - 2.2 **Status på leverandørmøde med KvalitetsIT** om samarbejdsmodel og månedlig release cyklus. 
 
-- 2.3 **Planlagt til release i december:**
-
-  **Admin Site 7.2.0**: Se indhold af relesae her:
+- 2.3 **Planlagt til release af admin-site i december:**
 
 https://github.com/OS2borgerPC/os2borgerpc-admin-site/milestone/2
 
