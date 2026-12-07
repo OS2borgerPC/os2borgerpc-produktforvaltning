@@ -3,7 +3,7 @@
 
 **Status**
 - [x] Referat klar til godkendelse
-- [ ] Referat godkendt
+- [x] Referat godkendt. Godkendt 7. dec. 2026.
 
 ## Mødefakta
   
