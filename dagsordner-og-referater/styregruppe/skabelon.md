@@ -9,7 +9,7 @@
   
 **Mødenavn**: OS2borgerpc styregruppemøde  (Afholdes 1. torsdag i måneden)
 
-**Tid**: dd.mm.yyy  kl. Start tid - Slut tid  
+**Tid**: dd.mm.yyy  kl. 13 - 14
 
 **Sted**: Virtuel
 
